@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 210 25% 97%;
+  --foreground: 222 35% 13%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 35% 13%;
+  --muted: 215 28% 94%;
+  --muted-foreground: 218 13% 43%;
+  --accent: 202 88% 42%;
+  --accent-foreground: 0 0% 100%;
+  --primary: 221 83% 42%;
+  --primary-foreground: 0 0% 100%;
+  --destructive: 0 72% 58%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 215 23% 87%;
+  --input: 215 23% 84%;
+  --ring: 221 83% 42%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+html {
+  background: hsl(var(--background));
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #f7f9fc 0%, #eef3f8 100%);
+  color: hsl(var(--foreground));
+  letter-spacing: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b8c2d1;
+  border-radius: 999px;
+  border: 2px solid #f3f6fa;
+}
+
+.data-grid {
+  scrollbar-width: thin;
+}
